@@ -1,1 +1,0 @@
-[![npm version](https://img.shields.io/npm/v/cute-framework.svg)](https://www.npmjs.com/package/cute-framework)
